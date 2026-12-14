@@ -1,0 +1,4 @@
+python-telegram-bot[job-queue]>=20.7,<22
+supabase>=2.0
+python-dotenv>=1.0
+jdatetime>=5.0
